@@ -1,17 +1,32 @@
 # Signal Approximation with Basis Expansions
 
+For the target $f(x)=x\cos(2x)+0.5$ on $[-\pi,\pi]$, the degree-10 Legendre approximation has integrated squared error **0.00225039843**. The residual plot shows where the curves differ.
+
+![Projection and residual](response.png)
+
+$$
+\hat f(x)=\sum_{n=0}^{10} a_n P_n(x/\pi),\qquad
+a_n=\frac{2n+1}{2\pi}\int_{-\pi}^{\pi}f(x)P_n(x/\pi)\,dx
+$$
+
+The chart uses 100-point Gauss–Legendre quadrature. The polynomial and Legendre bases span the same space at this degree, which explains their matching errors. The other targets differ, so their errors cannot rank all five methods.
+
+[View calculations (PDF)](basis-expansion.pdf) · [Editable Mathcad worksheet](basis-expansion.xmcd)
+
+The PDF displays saved Mathcad regions. Open the XMCD in Mathcad to change parameters and recalculate.
+
 A numerical study of signal approximation using orthogonal and non-orthogonal bases. The Mathcad 15 worksheet computes reconstructions and integrated squared errors; the calculations were independently checked in Python.
 
-## Approach
+## Saved results
 
-The study uses tenth-order Legendre and Chebyshev polynomial expansions, a non-orthogonal polynomial expansion, and Bessel J0 and J1 expansions using 20 positive roots. Legendre and the non-orthogonal basis use f(x) = x cos(2x) + 0.5 on [-pi, pi]. The Chebyshev and Bessel cases use separate target functions.
+| Basis | Integrated squared error |
+| --- | ---: |
+| Legendre | 0.00225039843 |
+| Non-orthogonal polynomial | 0.00225039843 |
+| Chebyshev | 1.40091 × 10⁻⁸ |
+| Bessel J₀ | 3.84208 × 10⁻⁵ |
+| Bessel J₁ | 3.81949 × 10⁻⁵ |
 
-## Results
+Polynomial expansions use degree 10. Each Bessel series uses 20 positive roots.
 
-Integrated squared errors reported by the calculations: Legendre 0.00225039843; Chebyshev 1.40091e-8; non-orthogonal basis 0.00225039843; Bessel J0 3.84208e-5; Bessel J1 3.81949e-5.
-
-The cases use different functions and intervals, so these values are not a single like-for-like ranking. The Legendre and non-orthogonal expansions use the same target and interval.
-
-## Tools
-
-Mathcad 15 for the calculations and plots; Python for independent numerical verification.
+[Editable Mathcad source](basis-expansion.xmcd)
