@@ -1,13 +1,13 @@
 # Signal Approximation with Basis Expansions
 
-For the target $f(x)=x\cos(2x)+0.5$ on $[-\pi,\pi]$, the degree-10 Legendre approximation has integrated squared error **0.00225039843**. The residual plot shows where the curves differ.
+For the target $`f(x)=x\cos(2x)+0.5`$ on $`[-\pi,\pi]`$, the degree-10 Legendre approximation has integrated squared error **0.00225039843**. The residual plot shows where the curves differ.
 
 ![Projection and residual](response.png)
 
-$$
+```math
 \hat f(x)=\sum_{n=0}^{10} a_n P_n(x/\pi),\qquad
 a_n=\frac{2n+1}{2\pi}\int_{-\pi}^{\pi}f(x)P_n(x/\pi)\,dx
-$$
+```
 
 The chart uses 100-point Gauss–Legendre quadrature. The polynomial and Legendre bases span the same space at this degree, which explains their matching errors. The other targets differ, so their errors cannot rank all five methods.
 

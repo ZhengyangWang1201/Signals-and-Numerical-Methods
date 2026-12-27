@@ -2,7 +2,7 @@
 
 [**Basis expansions**](basis-expansion) · [Mathcad preview](basis-expansion/basis-expansion.pdf)
 
-Degree-10 projection of $f(x)=x\cos(2x)+0.5$ on $[-\pi,\pi]$. The integrated squared error is **0.0022504**.
+Degree-10 projection of $`f(x)=x\cos(2x)+0.5`$ on $`[-\pi,\pi]`$. The integrated squared error is **0.0022504**.
 
 [![Projection and residual](basis-expansion/response.png)](basis-expansion)
 
