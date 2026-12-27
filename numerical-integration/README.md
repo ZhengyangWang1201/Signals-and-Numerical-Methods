@@ -6,6 +6,8 @@ On eight equal intervals, Simpson's rule gave **2.431014** against a reference o
 I=\int_0^8(0.8e^{-0.15x}\sin(1.8x)+0.06x)\,dx
 ```
 
-![Curve and sample locations](quadrature.png)
+![Five estimates and their absolute errors](result.png)
+
+[Integrand and nine sample points](quadrature.png) · The columns use the same method order as the CSV.
 
 Run [compare_rules](compare_rules.m) in MATLAB R2025b. It checks the adaptive integral against an analytical antiderivative and verifies the trapezoid identity. [Compare all five results](comparison.csv).

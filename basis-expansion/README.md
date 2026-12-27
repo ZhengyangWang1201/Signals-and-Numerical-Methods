@@ -2,7 +2,7 @@
 
 For the target $`f(x)=x\cos(2x)+0.5`$ on $`[-\pi,\pi]`$, the degree-10 Legendre approximation has integrated squared error **0.00225039843**. The residual plot shows where the curves differ.
 
-![Projection and residual](response.png)
+![Projection and residual](result.png)
 
 ```math
 \hat f(x)=\sum_{n=0}^{10} a_n P_n(x/\pi),\qquad
@@ -18,6 +18,8 @@ The PDF displays saved Mathcad regions. Open the XMCD in Mathcad to change param
 A numerical study of signal approximation using orthogonal and non-orthogonal bases. The Mathcad 15 worksheet computes reconstructions and integrated squared errors; the calculations were independently checked in Python.
 
 ## Saved results
+
+Only the first row is plotted above. The residual uses signal units. The table integrates its square over the full interval.
 
 | Basis | Integrated squared error |
 | --- | ---: |
